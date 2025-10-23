@@ -1,0 +1,161 @@
+/* ====== Reset dan Font ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f3fdf5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ====== Container Utama ====== */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 128, 0, 0.15);
+  padding: 30px 40px;
+}
+
+/* ====== Judul ====== */
+h1 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+/* ====== Gambar ====== */
+.image {
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(0, 128, 0, 0.3);
+}
+
+/* ====== Paragraf ====== */
+p {
+  margin-bottom: 15px;
+  text-align: justify;
+  font-size: 16px;
+}
+
+/* ====== Daftar Khasiat ====== */
+h3 {
+  color: #1b5e20;
+  margin-bottom: 10px;
+  margin-top: 15px;
+}
+
+ol {
+  margin-left: 25px;
+  color: #333;
+}
+
+ol li {
+  margin-bottom: 8px;
+}
+
+/* ====== Galeri Foto Alpukat ====== */
+.foto {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.foto .image {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* ====== Promo Section ====== */
+.promo {
+  background: linear-gradient(135deg, #a5d6a7, #81c784);
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  color: #1b5e20;
+  margin-top: 30px;
+  box-shadow: 0 4px 10px rgba(0, 128, 0, 0.2);
+}
+
+.promo h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.promo h3 {
+  font-size: 1.2rem;
+}
+
+del {
+  color: #c62828;
+}
+
+/* ====== Info COD ====== */
+.cod {
+  background-color: #e8f5e9;
+  border-left: 5px solid #4caf50;
+  padding: 15px;
+  margin-top: 25px;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+/* ====== Tombol Pesan ====== */
+#tombol {
+  display: block;
+  width: 220px;
+  margin: 25px auto;
+  padding: 12px 0;
+  background: #43a047;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+#tombol:hover {
+  background: #2e7d32;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(46, 125, 50, 0.4);
+}
+
+/* ====== Responsif ====== */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .foto .image {
+    width: 140px;
+    height: 140px;
+  }
+
+  #tombol {
+    width: 180px;
+    font-size: 16px;
+  }
+}

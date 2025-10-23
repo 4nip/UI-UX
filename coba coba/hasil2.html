@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hasil Pemesanan Barang</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      padding: 20px;
+      background: #f9f9f9;
+    }
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .data-group {
+      margin: 15px 0;
+    }
+    label {
+      font-weight: bold;
+      color: #555;
+    }
+    p {
+      margin: 5px 0 15px 0;
+      padding: 10px;
+      background: #f2f2f2;
+      border-radius: 6px;
+    }
+    .back-btn {
+      display: block;
+      margin: 30px auto 0;
+      padding: 10px 20px;
+      background: #4CAF50;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      text-align: center;
+      width: fit-content;
+    }
+    .back-btn:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Hasil Pemesanan Barang</h1>
+          <div class="form-left">
+          <img id="preview" src="samsu.jpg" alt="Gambar Produk">
+          <!-- input file disembunyikan -->
+          <input type="file" id="productImage" accept="image/*" style="display:none;">
+        </div>
+    <div id="result"></div>
+    <a class="back-btn" href="form.html">← Kembali ke Form</a>
+  </div>
+
+  <script>
+    // ambil parameter dari URL
+    const params = new URLSearchParams(window.location.search);
+
+    // tampilkan data
+    const resultDiv = document.getElementById('result');
+    resultDiv.innerHTML = `
+      <div class="data-group">
+        <label>Title:</label>
+        <p>${params.get('title') || '-'}</p>
+      </div>
+      <div class="data-group">
+        <label>Description:</label>
+        <p>${params.get('description') || '-'}</p>
+      </div>
+      <div class="data-group">
+        <label>Account Number:</label>
+        <p>${params.get('account') || '-'}</p>
+      </div>
+      <div class="data-group">
+        <label>Bank:</label>
+        <p>${params.get('bank') || '-'}</p>
+      </div>
+      <div class="data-group">
+        <label>Account Holder Name:</label>
+        <p>${params.get('holder') || '-'}</p>
+      </div>
+      <div class="data-group">
+        <label>Transaction:</label>
+        <p>${params.get('transaction') || '-'}</p>
+      </div>
+      <div class="data-group">
+        <label>Send to Mobile Phone:</label>
+        <p>${params.get('mobile') || '-'}</p>
+      </div>
+      <div class="data-group">
+        <label>Send to Email:</label>
+        <p>${params.get('email') || '-'}</p>
+      </div>
+    `;
+  </script>
+</body>
+</html>
